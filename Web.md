@@ -1,1 +1,6 @@
-Page du wiki pour le service web
+#Wiki Web
+## Installation
+## Configuration
+## Maintenance
+## Monitoring
+## Troubleshooting
