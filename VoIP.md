@@ -1,1 +1,6 @@
-Page du wiki pour le service de VoIP
+#Wiki VoIP
+## Installation
+## Configuration
+## Maintenance
+## Monitoring
+## Troubleshooting
