@@ -1,1 +1,6 @@
-Page du wiki pour le service mail
+#Wiki Mail
+## Installation
+## Configuration
+## Maintenance
+## Monitoring
+## Troubleshooting
