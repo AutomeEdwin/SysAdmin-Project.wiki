@@ -1,2 +1,6 @@
-page du wiki pour le service DNS
-### Installation
+#Wiki DNS
+## Installation
+## Configuration
+## Maintenance
+## Monitoring
+## Troubleshooting
