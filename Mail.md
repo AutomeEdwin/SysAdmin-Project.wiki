@@ -1,4 +1,4 @@
-#Wiki Mail
+# Wiki Mail
 ## Installation
 ## Configuration
 ## Maintenance
