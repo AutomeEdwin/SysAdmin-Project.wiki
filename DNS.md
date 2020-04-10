@@ -4,7 +4,7 @@
 
 
 
-1. Création des réseaux (si pas encore existants)
+### Création des réseaux (si pas encore existants)
 
         1. Réseau interne (résolveur + SOA interne + DB + site intranet)
 
@@ -14,7 +14,7 @@
 
                 sudo docker network create --driver=bridge --subnet=192.168.1.0/24 --gateway=192.168.1.1 dmz
 
-1. Résolveur
+### Résolveur
    
         1. Création de l'image docker à partir du Dockerfile:
 
@@ -24,7 +24,7 @@
 
                 sudo docker run -d --net=local --ip=192.168.0.2 --name=[container name] [image name]
 
-2. SOA interne
+### SOA interne
 
         1. Création de l'image docker à partir du Dockerfile:
 
@@ -34,7 +34,7 @@
 
                 sudo docker run -d --net=local --ip=192.168.0.3 --name=[container name] [image name]
 
-3. SOA externe
+### SOA externe
 
         1. Création de l'image docker à partir du Dockerfile:
 
