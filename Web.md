@@ -1,6 +1,8 @@
 # Wiki Web
-## Installation
-<p> Lancer les containers docker grâce au fichier docker compose via la commande ci-dessous (cf. Lancement-réseau-... .md). Ce fichier se chargera la lancer et paramétrer chaque container. Veiller à placer les services internes et les services externe de manière séparée ! Si toute fois vous désirez lancer chaque container séparemment par vous même, suivez les étapes suivantes et veillez à vous trouver dans le bon dossier pour chaque service.</p>
+
+## Installation manuelle
+
+<p>Lancer les containers docker grâce au fichier docker compose via la commande ci-dessous (cf. Lancement-réseau-... .md). Ce fichier se chargera la lancer et paramétrer chaque container. Veiller à placer les services internes et les services externe de manière séparée ! Si toute fois vous désirez lancer chaque container séparemment par vous même, suivez les étapes suivantes et veillez à vous trouver dans le bon dossier pour chaque service.</p>
 
 
 

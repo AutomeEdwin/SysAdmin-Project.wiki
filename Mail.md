@@ -1,6 +1,49 @@
 # Wiki Mail
-## Installation
+
+## Installation manuelle
+
+### Récupérer l'image sur Docker Hub
+            
+    sudo docker pull  tvial/docker-mailserver:latest
+
+### Créer un script bash pour installer les outils nécessaires
+
+    1. Créer un fichier texte dans lequelle vous ajoutez les lignes suivantes (le fichier doit porter l'extension .sh)
+
+        curl -o setup.sh https://raw.githubusercontent.com/tomav/docker-mailserver/master/setup.sh; chmod a+x ./setup.sh
+
+        curl -o docker-compose.yml https://raw.githubusercontent.com/tomav/docker-mailserver/master/docker-compose.yml.dist
+
+        curl -o .env https://raw.githubusercontent.com/tomav/docker-mailserver/master/.env.dist
+
+        curl -o env-mailserver https://raw.githubusercontent.com/tomav/docker-mailserver/master/env-mailserver.dist
+
+    2. Rendre ce fichier exécutable et l'exécuter
+
+        chmod +x [nomDuFichier.sh] && ./[nomDuFichier.sh]
+
+        Vous devriez avoir un noueau fichier .sh appelé "setup.sh"
+
+    3. Lancer le container 
+
+        docker-compose up -d [nomDuContainer]
+
 ## Configuration
+
+### Créer des adresses email
+
+    ./setup.sh email add [user@domain] [password]
+
+### Générer des clés DKIM
+
+    ./setup.sh config dkim
+
+### Redémarrez le container pour être sur que tout a bien été appliqué
+
+    docker-compose down && docker pull tvial/docker-mailserver:latest && docker-compose up -d [nomDuContainer]
+
 ## Maintenance
+
 ## Monitoring
+
 ## Troubleshooting

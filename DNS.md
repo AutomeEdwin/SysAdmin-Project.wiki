@@ -1,8 +1,8 @@
 # Wiki DNS
+
 ## Installation
-<p> Lancer les containers docker grâce au fichier docker compose via la commande ci-dessous (cf. Lancement-réseau-... .md). Ce fichier se chargera la lancer et paramétrer chaque container. Veiller à placer les services internes et les services externe de manière séparée ! Si toute fois vous désirez lancer chaque container séparemment par vous même, suivez les étapes suivantes et veillez à vous trouver dans le bon dossier pour chaque service.</p>
 
-
+<p>Lancer les containers docker grâce au fichier docker compose via la commande ci-dessous (cf. Lancement-réseau-... .md). Ce fichier se chargera la lancer et paramétrer chaque container. Veiller à placer les services internes et les services externe de manière séparée ! Si toute fois vous désirez lancer chaque container séparemment par vous même, suivez les étapes suivantes et veillez à vous trouver dans le bon dossier pour chaque service.</p>
 
 ### Création des réseaux (si pas encore existants)
 
@@ -44,12 +44,14 @@
 
                 sudo docker run -d -p 53:53/tcp -p 53:53/udp --net=dmz --ip=192.168.1.2 --name=[container name] [image name]
 
-
 ```diff
 - Lors de la création du SOA externe, il se peut qu'une erreur survienne vous indiquant que le port 53 (utilisé par le service DNS) soit déjà occupé. Cela provient du fait qu'un service DNS déjà présent sur votre machine l'utilise. Pour libérer le port saisissez la commande suivant: "sudo systemctl stop systemd-resolved.service". Ensuite relancer le container.
 ```
+
 ## Configuration
+
 ### Résolveur
+
 1. fichier de configuration (named.conf)
    
         options {
@@ -140,8 +142,9 @@
         };
 
 ### SOA interne
+
 1. Fichier de configuration (named.conf)
-   
+
        options {
                 directory "/var/bind";
 
@@ -192,8 +195,6 @@
                 file "/etc/bind/0.168.192.in-addr-arpa";
         };
 
-
-
 2. Fichier de zone interne
 
         $ORIGIN local.wt1-5.ephec-ti.be.
@@ -212,7 +213,6 @@
 
         intranet    IN      A       192.168.0.4
         db          IN      A       192.168.0.5
-
 
 3. Fichie de zone reverse
 
@@ -234,7 +234,6 @@
         5               IN      PTR     db.local.wt1-5.ephec-ti.be.
 
 ### SOA externe
-
 ```diff
 - Veillez à bien le séparer du résolveur et du SOA interne
 ```
@@ -279,7 +278,6 @@
                 file "/etc/bind/wt1-5.ephec-ti.be";
         };
 
-
 2. Fichier de zone externe
 
         $ORIGIN wt1-5.ephec-ti.be.
@@ -306,9 +304,8 @@
 ## Maintenance
 
 1. Vérification du bon paramétrage des SOA et résolveur
-   
+  
         dig wt1-5.ephec-ti.be
-
 
 ## Monitoring
 ## Troubleshooting
