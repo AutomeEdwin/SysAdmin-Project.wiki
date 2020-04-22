@@ -308,4 +308,17 @@
         dig wt1-5.ephec-ti.be
 
 ## Monitoring
+
+### Outil DNSTOP 
+        
+        ///TODO
+
 ## Troubleshooting
+
+### Dig
+
+        ///TODO
+
+### NSLOOKUP
+
+        ///TODO
