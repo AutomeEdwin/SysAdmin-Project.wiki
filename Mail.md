@@ -22,7 +22,7 @@
 
         chmod +x [nomDuFichier.sh] && ./[nomDuFichier.sh]
 
-        Vous devriez avoir un noueau fichier .sh appelé "setup.sh"
+        *Vous devriez avoir un noueau fichier .sh appelé "setup.sh"
 
     3. Lancer le container 
 
