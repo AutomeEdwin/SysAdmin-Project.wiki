@@ -5,6 +5,4 @@
 
     sudo docker-compose up -d
 
-
    !!! Attention le serveur mail a son propre docker-compose (voir page du wiki sur le Mail) !!!
-   

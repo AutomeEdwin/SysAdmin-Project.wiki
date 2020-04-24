@@ -309,16 +309,36 @@
 
 ## Monitoring
 
-### Outil DNSTOP 
-        
-        ///TODO
+### Outil DNSTOP
+
+        1. Installation
+           
+                - sudo apt update 
+                - sudo apt install dnstop 
+
+        2. Utilisation
+
+                - sudo dnstop {interface-name}
+
+                Commandes utiles pendant le fonctionnement de dnstop (appuyez pendant l'analyse):
+                        - d -> Afficher les adresses ip des clients DNS
+                        - t -> Afficher les types de requêtes effectuées
+                        - ? -> Afficher toutes les commandes possibles
 
 ## Troubleshooting
 
-### Dig
+### Utiliser dig pour vérifier le bon fonctionnement du serveur DNS
 
-        ///TODO
+        - dig [domainName or ip address]
 
-### NSLOOKUP
+        Exemple: dig wt1-5.ephec-ti.be
 
-        ///TODO
+### Vérifier les fichiers de log
+
+        - tail â€"f /var/log/message
+
+### Vérifier le(s) fichier(s) de zone
+
+        -  named-checkconf /etc/bind/named.conf
+
+        S'il y a une erreur dans le fichier de zone, la commande vous l'indiquera dans le terminal. Mais elle n'affichera rien s'il n'y a pas d'erreur.
