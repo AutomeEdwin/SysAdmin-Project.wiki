@@ -53,7 +53,7 @@
 ### Résolveur
 
 1. fichier de configuration (named.conf)
-   
+
         options {
                 directory "/var/bind";
 
@@ -145,7 +145,7 @@
 
 1. Fichier de configuration (named.conf)
 
-       options {
+        options {
                 directory "/var/bind";
 
                 // Configure the IPs to listen on here.
@@ -185,15 +185,16 @@
 
         #Zone locale
         zone "local.wt1-5.ephec-ti.be" {
-                type master;
-                file "/etc/bind/local.wt1-5.ephec-ti.be";
+        type master;
+        file "/etc/bind/local.wt1-5.ephec-ti.be";
         };
 
         #Zone reverse
         zone "0.168.192.in-addr.arpa" IN {
-                type master;
-                file "/etc/bind/0.168.192.in-addr-arpa";
+        type master;
+        file "/etc/bind/0.168.192.in-addr-arpa";
         };
+
 
 2. Fichier de zone interne
 
@@ -274,8 +275,8 @@
 
         #Zone locale
         zone "wt1-5.ephec-ti.be" {
-                type master;
-                file "/etc/bind/wt1-5.ephec-ti.be";
+        type master;
+        file "/etc/bind/wt1-5.ephec-ti.be";
         };
 
 2. Fichier de zone externe
@@ -303,7 +304,7 @@
 
 ## Maintenance
 
-1. Vérification du bon paramétrage des SOA et résolveur
+1. Vérification du bon fonctionnement des SOA et résolveur
   
         dig wt1-5.ephec-ti.be
 
@@ -311,12 +312,7 @@
 
 ### Outil DNSTOP
 
-        1. Installation
-           
-                - sudo apt update 
-                - sudo apt install dnstop 
-
-        2. Utilisation
+        1. Utilisation
 
                 - sudo dnstop {interface-name}
 
@@ -335,10 +331,10 @@
 
 ### Vérifier les fichiers de log
 
-        - tail â€"f /var/log/message
+        - cat /var/lib/bind/bind.log
 
 ### Vérifier le(s) fichier(s) de zone
 
         -  named-checkconf /etc/bind/named.conf
 
-        S'il y a une erreur dans le fichier de zone, la commande vous l'indiquera dans le terminal. Mais elle n'affichera rien s'il n'y a pas d'erreur.
+        S'il y a une erreur dans le fichier de zone, la commande vous l'indiquera dans le terminal autrement elle n'affichera rien.
