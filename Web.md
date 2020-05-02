@@ -4,7 +4,6 @@
 
 <p>Lancer les containers docker grâce au fichier docker compose via la commande ci-dessous (cf. Lancement-réseau-... .md). Ce fichier se chargera la lancer et paramétrer chaque container. Veiller à placer les services internes et les services externe de manière séparée ! Si toute fois vous désirez lancer chaque container séparemment par vous même, suivez les étapes suivantes et veillez à vous trouver dans le bon dossier pour chaque service.</p>
 
-
 ### Création des réseaux (si pas encore existants)
 
         1. Réseau interne (résolveur + SOA interne + DB + site intranet)
@@ -25,9 +24,18 @@
 
            sudo docker run -d --net=local --ip=192.168.0.2 --name=[container name] [image name]
 
-### Base de données
+### Base de données (local)
 
-        - SOON
+        1. Création de l'image docker à partir du Dockerfile:
+
+           sudo docker build . -t [image name]
+
+        2. Lancer le container: 
+
+            sudo docker run -d -p 4200:4200 --net=local --ip=192.168.0.5 --name=[container name] -e MYSQL_ROOT_PASSWORD=sqlpasswd [image name]
+
+
+        Comme ces commmandes sont plutôt longues à taper, nous conseillons d'utiliser les fichiers docker-compose pour limiter le risque d'erreur
 
 ### Sites DMZ
 
