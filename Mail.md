@@ -8,7 +8,7 @@
 
 ### Créer un script bash pour installer les outils nécessaires
 
-    1. Créer un fichier texte dans lequelle vous ajoutez les lignes suivantes (le fichier doit porter l'extension .sh)
+    1. Créer un fichier texte dans lequel vous ajoutez les lignes suivantes (le fichier doit porter l'extension .sh)
 
         curl -o setup.sh https://raw.githubusercontent.com/tomav/docker-mailserver/master/setup.sh; chmod a+x ./setup.sh
 
@@ -38,7 +38,7 @@
 
     ./setup.sh config dkim
 
-### Redémarrez le container pour être sur que tout a bien été appliqué
+### Redémarrez le container pour être sûr que tout a bien été appliqué
 
     docker-compose down && docker pull tvial/docker-mailserver:latest && docker-compose up -d [nomDuContainer]
 
