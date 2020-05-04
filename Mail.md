@@ -38,6 +38,8 @@
 
     ./setup.sh config dkim
 
+    Cette commande génère un fichier config/opendkim/keys/domain.tld/mail.txt . Copier sont contenu dans le fichier de zone de votre SOA externe (n'oubliez pas de le redémarrer pour que les changement deviennent effectifs).
+
 ### Redémarrez le container pour être sur que tout a bien été appliqué
 
     docker-compose down && docker pull tvial/docker-mailserver:latest && docker-compose up -d [nomDuContainer]
