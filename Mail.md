@@ -8,7 +8,7 @@
 
 ### Créer un script bash pour installer les outils nécessaires
 
-    1. Créer un fichier texte dans lequelle vous ajoutez les lignes suivantes (le fichier doit porter l'extension .sh)
+    1. Créer un fichier texte dans lequel vous ajoutez les lignes suivantes (le fichier doit porter l'extension .sh)
 
         curl -o setup.sh https://raw.githubusercontent.com/tomav/docker-mailserver/master/setup.sh; chmod a+x ./setup.sh
 
@@ -38,9 +38,13 @@
 
     ./setup.sh config dkim
 
+<<<<<<< HEAD
     Cette commande génère un fichier config/opendkim/keys/domain.tld/mail.txt . Copier sont contenu dans le fichier de zone de votre SOA externe (n'oubliez pas de le redémarrer pour que les changement deviennent effectifs).
 
 ### Redémarrez le container pour être sur que tout a bien été appliqué
+=======
+### Redémarrez le container pour être sûr que tout a bien été appliqué
+>>>>>>> 94b0912274d752cdd4c856dbe3782e6d5df1439b
 
     docker-compose down && docker pull tvial/docker-mailserver:latest && docker-compose up -d [nomDuContainer]
 
