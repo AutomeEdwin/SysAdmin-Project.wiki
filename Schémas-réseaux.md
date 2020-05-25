@@ -1,7 +1,7 @@
 # Schéma réseau du prototype
 
-![schéma prototype.png](https://github.com/AutomeEdwin/SysAdmin-Project/tree/master/img/schéma_prototype.png)
+![schéma prototype](https://raw.githubusercontent.com/AutomeEdwin/SysAdmin-Project/master/img/sch%C3%A9ma_prototype.PNG)
 
 # Schéma réseau de l'infrastructure WoodyToys
 
-![schéma logique](https://github.com/AutomeEdwin/SysAdmin-Project/tree/master/img/schéma_logique_woodytoys.png)
+![schéma logique](https://raw.githubusercontent.com/AutomeEdwin/SysAdmin-Project/master/img/sch%C3%A9ma_logique_woodytoys.PNG)
