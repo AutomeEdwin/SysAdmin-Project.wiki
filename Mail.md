@@ -48,10 +48,6 @@
 
     docker-compose down && docker pull tvial/docker-mailserver:latest && docker-compose up -d [nomDuContainer]
 
-## Maintenance
-
-## Monitoring
-
 ## Troubleshooting
 
     Pour entrer dans le container : sudo docker exec -ti [container name] bash

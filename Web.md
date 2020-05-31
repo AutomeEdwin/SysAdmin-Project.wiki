@@ -132,7 +132,13 @@
 
 ## Maintenance
 
-## Monitoring
+    1. Test B2B
+
+        - Via le navigateur ou via la commande elinks : "elinsk b2b.wt1-5.ephec-ti.be"
+
+    2. Test Portail
+   
+        - Via le navigateur ou via la commande elinks : "elinsk www.wt1-5.ephec-ti.be"
 
 ## Troubleshooting
 
@@ -143,4 +149,3 @@
         - cd /var/log/apache2
         - ls [pour lister les fichiers]
         - cat [nom du fichier montrer par ls]
-
