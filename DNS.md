@@ -45,7 +45,7 @@
                 sudo docker run -d -p 53:53/tcp -p 53:53/udp --net=dmz --ip=192.168.1.2 --name=[container name] [image name]
 
 ```diff
-- Lors de la création du SOA externe, il se peut qu'une erreur survienne vous indiquant que le port 53 (utilisé par le service DNS) soit déjà occupé. Cela provient du fait qu'un service DNS déjà présent sur votre machine l'utilise. Pour libérer le port saisissez la commande suivant: "sudo systemctl stop systemd-resolved.service". Ensuite relancer le container.
+- Lors de la création du SOA externe, il se peut qu'une erreur survienne vous indiquant que le port 53 (utilisé par le service DNS) soit déjà occupé. Cela provient du fait qu'un service DNS déjà présent sur votre machine l'utilise. Pour libérer le port saisissez la commande suivant: "sudo systemctl stop systemd-resolved.service". Ensuite relancer le container avec "sudo docker container start [container name]".
 ```
 
 ## Configuration
@@ -290,27 +290,51 @@
                                 2419200     ; Expire
                                 604800 )    ; Negative Cache TTL
         ;
+                IN      NS      ns.wt1-5.ephec-ti.be.
+                IN      MX  10  mail
+        ns      IN      A       51.178.40.8
         ;
-                    IN      NS      ns.wt1-5.ephec-ti.be.
+        b2b     IN      A       51.178.40.8
+        www     IN      A       51.178.40.8
         ;
-        ns          IN      A       51.178.40.8
-        ;
-        b2b         IN      A       51.178.40.8
-        portail     IN      A       51.178.40.8
-        ;
-        mail        IN      A       51.178.41.18
-        smtp        IN      CNAME   mail
-        imap        IN      CNAME   mail
+        mail    IN      A       51.178.41.18
+        smtp    IN      CNAME    mail
+        imap    IN      CNAME   mail
+        mail._domainkey	IN	TXT	([contenu Mail/config/opendkim/keys/domainname/mail.txt]):
 
 ## Maintenance
 
-1. Vérification du bon fonctionnement des SOA et résolveur
-  
-        dig wt1-5.ephec-ti.be
+### Utiliser dig pour vérifier le bon fonctionnement du serveur DNS
+
+        - dig [domainName or ip address]
+
+        Exemple: dig wt1-5.ephec-ti.be
+
+        Type de réponse attendue:
+        ___________________________________________________
+        ; <<>> DiG 9.11.5-P4-5.1-Debian <<>> wt1-5.ephec-ti.be
+        ;; global options: +cmd
+        ;; Got answer:
+        ;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 65025
+        ;; flags: qr rd ra; QUERY: 1, ANSWER: 0, AUTHORITY: 1, ADDITIONAL: 1
+
+        ;; OPT PSEUDOSECTION:
+        ; EDNS: version: 0, flags:; udp: 4096
+        ;; QUESTION SECTION:
+        ;wt1-5.ephec-ti.be.		IN	A
+
+        ;; AUTHORITY SECTION:
+        wt1-5.ephec-ti.be.	3600	IN	SOA	ns.wt1-5.ephec-ti.be. e.autome.students.ephec.be. 1 604800 86400 2419200 604800
+
+        ;; Query time: 89 msec
+        ;; SERVER: 8.26.56.26#53(8.26.56.26)
+        ;; WHEN: dim mai 31 14:39:20 CEST 2020
+        ;; MSG SIZE  rcvd: 109
+        __________________________________________________
 
 ## Monitoring
 
-### Outil DNSTOP
+### Outil DNSTOP pour des statistiques d'utilisation
 
         1. Utilisation
 
@@ -323,11 +347,7 @@
 
 ## Troubleshooting
 
-### Utiliser dig pour vérifier le bon fonctionnement du serveur DNS
-
-        - dig [domainName or ip address]
-
-        Exemple: dig wt1-5.ephec-ti.be
+Une grande partie des commandes doivent s'effectuées dans le container. Pour y entrer faites "sudo docker exec -it [container name] bash".
 
 ### Vérifier les fichiers de log
 

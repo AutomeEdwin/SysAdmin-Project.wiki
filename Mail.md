@@ -3,7 +3,7 @@
 ## Installation manuelle
 
 ### Récupérer l'image sur Docker Hub
-            
+
     sudo docker pull  tvial/docker-mailserver:latest
 
 ### Créer un script bash pour installer les outils nécessaires
@@ -38,13 +38,13 @@
 
     ./setup.sh config dkim
 
-<<<<<<< HEAD
     Cette commande génère un fichier config/opendkim/keys/domain.tld/mail.txt . Copier sont contenu dans le fichier de zone de votre SOA externe (n'oubliez pas de le redémarrer pour que les changement deviennent effectifs).
 
+### Activer spamassassin
+
+    Dans le fichier "env-mailserver", trouver la ligne "ENABLE_SPAMASSASSIN" dans la section "Spamassassin section" et mettre la valeur égale à 1.
+
 ### Redémarrez le container pour être sur que tout a bien été appliqué
-=======
-### Redémarrez le container pour être sûr que tout a bien été appliqué
->>>>>>> 94b0912274d752cdd4c856dbe3782e6d5df1439b
 
     docker-compose down && docker pull tvial/docker-mailserver:latest && docker-compose up -d [nomDuContainer]
 
@@ -53,3 +53,11 @@
 ## Monitoring
 
 ## Troubleshooting
+
+    Pour entrer dans le container : sudo docker exec -ti [container name] bash
+
+    1. Fichiers de log
+
+        - cd /var/log/mail
+        - ls (pour lister les fichiers)
+        - cat [nom du fichier montrer par ls]

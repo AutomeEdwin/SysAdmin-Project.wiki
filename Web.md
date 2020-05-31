@@ -134,12 +134,13 @@
 
 ## Monitoring
 
-### Module mod_status
-
-    ///TODO
-
-### Module ExtendedStauts
-
-    ///TODO
-
 ## Troubleshooting
+
+    Une grande partie des commandes doivent s'effectuées dans le container. Pour y entrer faites "sudo docker exec -it [container name] bash".
+
+    1. Accéder aux fichiers de log
+
+        - cd /var/log/apache2
+        - ls [pour lister les fichiers]
+        - cat [nom du fichier montrer par ls]
+
