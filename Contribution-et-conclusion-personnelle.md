@@ -1,4 +1,4 @@
-# Autome Edwin
+# Edwin Autome
 
 1. Contribution
 
