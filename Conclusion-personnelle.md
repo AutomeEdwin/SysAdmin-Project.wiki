@@ -13,7 +13,7 @@
 
 * **Conclusion personnelle**
 
-  Dus à des soucis administratifs, je me suis impliqué dans le projet avec un peu de retard. J'ai pu prendre connaissance de ce qui avait déjà été fait par les autres membres du groupe et de ce qu'il restait à réaliser comme tache. J'ai pu réaliser certaines taches manquantes dans le projet. Les tutoriels trouvés sur le net m'ont bien aidé dans la réalisition de ces taches. Je suis particulièrement fier d'avoir pu rattraper mon retard et participer à la réalisation de ce projet  captivant.
+  Dus à des soucis administratifs, je me suis impliqué dans le projet avec un peu de retard. J'ai pu prendre connaissance de ce qui avait déjà été fait par les autres membres du groupe et de ce qu'il restait à réaliser comme tache. J'ai pu réaliser certaines taches manquantes dans le projet. Les tutoriels trouvés sur le net m'ont bien aidé dans la réalisation de ces taches. Je suis particulièrement fier d'avoir pu rattraper mon retard et participer à la réalisation de ce projet  captivant.
 
 
 
