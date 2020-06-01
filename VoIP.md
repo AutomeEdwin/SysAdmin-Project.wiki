@@ -10,7 +10,5 @@
   * extensions.conf => Configuration des contextes
   * users.conf => Configuration des utilisateurs
   * voicemail.conf => Configuration de la messagerie vocale des utilisateurs
-## Maintenance 
-## Monitoring
 ## Troubleshooting
 Comme indiqué dans la section "[logfiles]" de notre fichier **loggers.conf**, les différentes erreurs et avertissements du serveur Asterisk seront disponibles dans le fichier de log **messages**. 
