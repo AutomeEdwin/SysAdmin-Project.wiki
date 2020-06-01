@@ -8,7 +8,7 @@
 
 * **Conclusion personnelle**
 
-   Ce projet ma sembler plutôt difficile au début  mais au fur et a mesure que nous avancions, les choses devenais plus claire.A travers ce projets j'ai pu mieux comprendre la condenarisation des services  chose qui ma été bien utile dans d'autres projets mais aussi de voir comment les différents services d'un réseau interagissent entre eux.
+   Ce projet m'a semblé plutôt difficile au début  mais au fur et à mesure que nous avancions, les choses devenaient plus claires.A travers ce projet j'ai pu mieux comprendre la conteneurisation des services, chose qui m'a été bien utile dans d'autres projets mais aussi de voir comment les différents services d'un réseau interagissent entre eux.
 
 
 # Patrick Tchoupe 
