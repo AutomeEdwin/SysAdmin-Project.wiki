@@ -1,10 +1,14 @@
 # Wiki VoIP
 ## Installation
+Une première méthode consisterait à télécharger l'image depuis le docker hub du projet
+ > docker pull automeedwin/sysadmin-project:voip
 
-Créer l'image à partir du DockerFile
+La deuxième méthode quant à elle consiste à :<br>
+
+**Créer l'image à partir du DockerFile se situant dans le dossier**
   > docker build -t wt5_voip:latest .
 
-Lancer le conteneur grace à la commande
+**Lancer le conteneur grace à la commande**
   > docker run -tid --name voip wt5_voip:latest<br>
   > docker run -ti voip
 
